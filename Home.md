@@ -1,3 +1,3 @@
-![](https://drive.google.com/file/d/1rd0MVK16k_p8IzDPTdr4okCt4CkeVkpC/view?usp=sharing)
+![Screenshot](homeGOT.png)
 
 Bienvenue sur le blog de la série Game of Throne que je viens de réaliser
